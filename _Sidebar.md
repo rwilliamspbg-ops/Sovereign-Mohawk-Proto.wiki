@@ -1,30 +1,51 @@
-🦅 [Sovereign-Mohawk Protocol](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/wiki/Home)
-🛠️ Getting Started
-[Installation Guide](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/main/README.md)
+📂 Sovereign Mohawk Wiki Sidebar
+Copy and paste this into your wiki’s _Sidebar.md or navigation settings to provide a clean, hierarchical structure for your users.
 
-[Python SDK Reference](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/main/sdk_cache.py)
+🏠 [Home](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
+🚀 Getting Started
+[Introduction](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23-introduction)
 
-[WASM Module Integration](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/tree/main/wasm-modules)
+[Quick Start Guide](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-quick-start)
 
-🔬 Theory & Proofs
-[Six-Theorem Stack](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/main/ACADEMIC_PAPER.md)
+[Installation (Go/Rust)](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23installation)
 
-[BFT Resilience (Theorem 1)](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/main/proofs/bft_resilience.md)
+[Python SDK v2 Docs](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto#python-sdk)
 
-[Privacy Budget (Theorem 2)](https://github.com/rwilliamspbg-ops/Sovereign_Map_Federated_Learning/blob/main/run_sovereign_test.py)
+🔐 Security & Quantum
+[Quantum-Ready Defaults](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto#quantum-ready-defaults)
 
-[L-Smooth Convergence](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign_Map_Federated_Learning/blob/main/documentation)
+[Hybrid KEX (x25519-mlkem)](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
-🏝️ Resiliency
-[Island Mode Logic](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign_Map_Federated_Learning%23%25EF%25B8%258F-technical-pillars)
+[XMSS TPM Attestation](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
-[State Recovery Protocols](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/main/sdk_cache.py)
+[Post-Quantum Ledger](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
-📊 Audit Logs
-[Zerve AI Test Suite](https://app.zerve.ai/notebook/114622d8-d67a-4ff0-81ec-911089d7ba24)
+🏗️ Core Architecture
+[Key Capabilities](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-key-capabilities)
 
-[200-Node Stress Test](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign_Map_Federated_Learning/blob/main/200_node_audit_summary.txt)
+[10M-Node Scaling Logic](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
-[Security Scrutiny Reports](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign_Map_Federated_Learning/tree/main/test-results)
+[Byzantine Fault Tolerance (55.5%)](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-key-capabilities)
 
-[Community Forum (Bitcointalk)](https://bitcointalk.org/index.php?topic=5575025.0)
+[zk-SNARK Proof Latency](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-key-capabilities)
+
+📊 Network Status
+[Genesis Testnet](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto#genesis-testnet)
+
+[Mainnet Readiness Gate](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto#one-click-mainnet--pqc-contract-readiness)
+
+[Epoch-Based Migration](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
+
+🤝 Community
+[Comparative Analysis](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-comparative-analysis)
+
+[Contribution Guidelines](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
+
+[Legal & Patent Notice](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
+
+Quick Stats
+Version: v2.0.1.Alpha
+
+Status: Quantum-Active
+
+Nodes: 10,000,000 (Target)
