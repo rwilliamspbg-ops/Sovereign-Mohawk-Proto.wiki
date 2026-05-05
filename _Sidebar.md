@@ -1,7 +1,7 @@
 📂 Sovereign Mohawk Wiki Sidebar
-Copy and paste this into your wiki’s _Sidebar.md or navigation settings to provide a clean, hierarchical structure for your users.
 
 🏠 [Home](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
+
 🚀 Getting Started
 [Introduction](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23-introduction)
 
@@ -21,6 +21,7 @@ Copy and paste this into your wiki’s _Sidebar.md or navigation settings to pro
 [Post-Quantum Ledger](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
 🏗️ Core Architecture
+
 [Key Capabilities](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-key-capabilities)
 
 [10M-Node Scaling Logic](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
@@ -37,6 +38,7 @@ Copy and paste this into your wiki’s _Sidebar.md or navigation settings to pro
 [Epoch-Based Migration](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
 🤝 Community
+
 [Comparative Analysis](https://www.google.com/search?q=https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto%23%25EF%25B8%258F-comparative-analysis)
 
 [Contribution Guidelines](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
@@ -44,6 +46,7 @@ Copy and paste this into your wiki’s _Sidebar.md or navigation settings to pro
 [Legal & Patent Notice](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto)
 
 Quick Stats
+
 Version: v2.0.1.Alpha
 
 Status: Quantum-Active
